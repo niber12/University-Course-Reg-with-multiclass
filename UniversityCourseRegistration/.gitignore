@@ -1,0 +1,18 @@
+# Compiled programs (rebuilt with `make`)
+*.exe
+*.o
+*.out
+UniversityCourseRegistration/app
+
+# Editor and IDE settings
+.vscode/
+.idea/
+
+# macOS / OS files
+.DS_Store
+__MACOSX/
+
+git rm --cached UniversityCourseRegistration/app.exe
+git rm UniversityCourseRegistration/NUL_
+git add .gitignore
+git commit -m "chore: add .gitignore and remove build artifacts"
